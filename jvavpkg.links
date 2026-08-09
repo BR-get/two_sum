@@ -1,0 +1,6 @@
+# jvavpkg.links - 超 100MB 资产外链清单
+# 格式: 文件名<TAB>SHA256<TAB>URL
+# 命中此清单的资产将从外链下载并强制校验 SHA256
+#
+# 示例:
+# two_sum-1.0.0-assets.dat  4D31B3D89F8A7C2B5E6F1A0C9D8E7F6A5B4C3D2E1F0A9B8C7D6E5F4A3B2C1  https://cdn.example.com/two_sum-1.0.0-assets.dat

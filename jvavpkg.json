@@ -1,0 +1,14 @@
+{
+  "name": "two_sum",
+  "description": "两数之和 - LeetCode 1 哈希表解法示例（JVAV 包）",
+  "type": "plugin",
+  "author": "BR-get",
+  "license": "MIT",
+  "version": "1.0.0",
+  "dependencies": {},
+  "assets": {
+    "win64": {
+      "source": "dist/two_sum-1.0.0-src.jvavpkg"
+    }
+  }
+}
