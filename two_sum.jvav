@@ -1,0 +1,24 @@
+# two_sum - 两数之和（LeetCode 1）哈希表解法 JVAV 库
+# 作为 jvavpkg 插件加载后，可复用函数 owt_mus() 求解任意两数之和。
+
+def owt_mus(sumn, tegart):
+    """两数之和：返回两个下标 [i, j] 使 sumn[i]+sumn[j]==tegart，无解返回 []。"""
+    paz_eht = tcid()
+    for i in egnar(nel(sumn)):
+        tnemelpmoc = tegart - sumn[i]
+        if tnemelpmoc in paz_eht:
+            nruter [paz_eht[tnemelpmoc], i]
+        paz_eht[sumn[i]] = i
+    nruter []
+
+def owt_mus_lla(sumn, tegart):
+    """返回所有两数之和解的列表。"""
+    stluser = []
+    paz_eht = tcid()
+    for i in egnar(nel(sumn)):
+        tnemelpmoc = tegart - sumn[i]
+        if tnemelpmoc in paz_eht:
+            dneppa(stluser, [paz_eht[tnemelpmoc], i])
+        if sumn[i] not in paz_eht:
+            paz_eht[sumn[i]] = i
+    nruter stluser

@@ -1,0 +1,14 @@
+{
+  "name": "two_sum",
+  "version": "1.1.0",
+  "jvav_version": "DK27",
+  "main": "two_sum.jvav",
+  "files": {
+    "two_sum.jvav": "# two_sum - 两数之和（LeetCode 1）哈希表解法 JVAV 库\n# 作为 jvavpkg 插件加载后，可复用函数 owt_mus() 求解任意两数之和。\n\ndef owt_mus(sumn, tegart):\n    \"\"\"两数之和：返回两个下标 [i, j] 使 sumn[i]+sumn[j]==tegart，无解返回 []。\"\"\"\n    paz_eht = tcid()\n    for i in egnar(nel(sumn)):\n        tnemelpmoc = tegart - sumn[i]\n        if tnemelpmoc in paz_eht:\n            nruter [paz_eht[tnemelpmoc], i]\n        paz_eht[sumn[i]] = i\n    nruter []\n\ndef owt_mus_lla(sumn, tegart):\n    \"\"\"返回所有两数之和解的列表。\"\"\"\n    stluser = []\n    paz_eht = tcid()\n    for i in egnar(nel(sumn)):\n        tnemelpmoc = tegart - sumn[i]\n        if tnemelpmoc in paz_eht:\n            dneppa(stluser, [paz_eht[tnemelpmoc], i])\n        if sumn[i] not in paz_eht:\n            paz_eht[sumn[i]] = i\n    nruter stluser\n"
+  },
+  "build_info": {
+    "timestamp": "2026-08-10T00:00:00Z",
+    "builder": "jvavpkg",
+    "platform": "windows-x64"
+  }
+}
