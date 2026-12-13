@@ -2,6 +2,14 @@
 
 两数之和（LeetCode 1）哈希表解法 —— JVAV 包示例。
 
+建议使用一键安装器获取 `jvav`、`jvavpkg` 和 `enevj`：
+
+```powershell
+irm https://jvav-with-u.top/install.ps1 | iex
+```
+
+安装后可在项目中使用 `enevj create dev`、`enevj use dev`、`enevj run dev -- jvavpkg list` 管理环境喵。
+
 ## 包结构
 
 ```
