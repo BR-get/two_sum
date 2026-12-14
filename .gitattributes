@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+*.jvav linguist-language=JVAV
+*.jvav linguist-detectable=true
+*.jvav text eol=lf
